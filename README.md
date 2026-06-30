@@ -1,5 +1,6 @@
 # Corpus-Whatsapp-AI
 Its a whatsapp AI with 0 API and for free if u wanna donate me u can UPI it to me on 9153044797@upi or pay as card
+Ping me on my whatsapp number 
 # Corpus - WhatsApp AI Bot
 A smart WhatsApp bot with AI capabilities, self-healing, and multiple features.
 ## Features
